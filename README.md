@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=20,12,27,17&height=220&section=header&text=Millena%20Kelly&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=✦%20Backend%20Developer%20·%20Student%20·%20Dream%20Builder%20✦&descAlignY=62&descSize=17&descColor=e9d5ff&stroke=c084fc&strokeWidth=2"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:3b0764,50:6d28d9,100:a855f7&height=220&section=header&text=Millena%20Kelly&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=✦%20Backend%20Developer%20·%20Student%20·%20Dream%20Builder%20✦&descAlignY=62&descSize=17&descColor=e9d5ff&stroke=c084fc&strokeWidth=2"/>
 
 <br/>
 
