@@ -17,7 +17,7 @@
 <br/>
 
 
-## 👩‍💻 Sobre mim
+## 👩‍💻 About me
 
 I'm passionate about technology, logic, and building meaningful solutions.  
 I enjoy diving deep into problems and transforming ideas into clean, efficient code.  
